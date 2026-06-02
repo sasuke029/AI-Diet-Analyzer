@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Model weights (too large for git — download/train separately)
+models/*.pth
+models/*.pt
+models/*.ckpt
+
+# Data & logs (personal, generated at runtime)
+data/meal_log.json
+data/meal_logs/
+data/profiles.json
+
+# Food101 dataset (4.8 GB — download separately)
+data/food-101/
+data/food-101.tar.gz
+
+# Environment variables
+.env
+.env.local
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.tmp.*
